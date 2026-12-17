@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T14:13:20.884145+00:00",
+  "generated_at": "2026-12-17T02:48:39.172748+00:00",
   "universe_size": 548,
   "min_met": 4,
   "candidates": [
     {
       "ticker": "HBAN",
-      "price": 12.63,
+      "price": 12.84,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 5,
@@ -13,6 +13,331 @@
       "weekly_conflict": false,
       "conditions": {
         "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 14.14,
+        "sma50": 15.02,
+        "sma200": 16.04,
+        "avg_vol_m": 29.9,
+        "retr_pct": 33.8,
+        "exp_date": "2026-12-11",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "LVS",
+      "price": 34.24,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 5,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 37.8,
+        "sma50": 37.86,
+        "sma200": 45.4,
+        "avg_vol_m": 6.83,
+        "retr_pct": 5.0,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "SRE",
+      "price": 77.38,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 5,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 78.54,
+        "sma50": 80.18,
+        "sma200": 86.23,
+        "avg_vol_m": 5.28,
+        "retr_pct": 26.3,
+        "exp_date": "2026-12-11",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "ROST",
+      "price": 197.99,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 5,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 207.21,
+        "sma50": 221.76,
+        "sma200": 225.18,
+        "avg_vol_m": 3.3,
+        "retr_pct": 20.0,
+        "exp_date": "2026-12-07",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "AMT",
+      "price": 195.61,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 5,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 186.06,
+        "sma50": 185.34,
+        "sma200": 176.08,
+        "avg_vol_m": 2.69,
+        "retr_pct": 18.0,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "AFL",
+      "price": 112.38,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 5,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 122.53,
+        "sma50": 121.84,
+        "sma200": 116.73,
+        "avg_vol_m": 2.16,
+        "retr_pct": 27.0,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "ELV",
+      "price": 357.59,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 5,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 381.45,
+        "sma50": 407.15,
+        "sma200": 378.48,
+        "avg_vol_m": 1.77,
+        "retr_pct": 28.9,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "VRSK",
+      "price": 206.86,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 5,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 204.41,
+        "sma50": 197.94,
+        "sma200": 186.27,
+        "avg_vol_m": 1.71,
+        "retr_pct": 37.3,
+        "exp_date": "2026-12-08",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "BIIB",
+      "price": 298.86,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 5,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 278.98,
+        "sma50": 257.84,
+        "sma200": 214.66,
+        "avg_vol_m": 1.54,
+        "retr_pct": 27.1,
+        "exp_date": "2026-12-03",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "MCO",
+      "price": 464.01,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 5,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 481.05,
+        "sma50": 485.19,
+        "sma200": 467.38,
+        "avg_vol_m": 0.77,
+        "retr_pct": 21.7,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "FICO",
+      "price": 658.01,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 5,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 667.8,
+        "sma50": 704.91,
+        "sma200": 1005.4,
+        "avg_vol_m": 0.57,
+        "retr_pct": 13.1,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "T",
+      "price": 22.43,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 22.63,
+        "sma50": 22.38,
+        "sma200": 23.93,
+        "avg_vol_m": 47.03,
+        "retr_pct": 42.2,
+        "exp_date": "2026-12-08",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "PFE",
+      "price": 25.5,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 28.02,
+        "sma50": 28.67,
+        "sma200": 26.45,
+        "avg_vol_m": 35.34,
+        "retr_pct": -76.7,
+        "exp_date": "2026-12-15",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "PCG",
+      "price": 14.43,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
         "expansion": true,
         "in_zone": true,
         "vol_confirm": true,
@@ -20,467 +345,17 @@
       },
       "details": {
         "sma20": 14.26,
-        "sma50": 15.07,
-        "sma200": 16.05,
-        "avg_vol_m": 28.87,
-        "retr_pct": 5.4,
-        "exp_date": "2026-12-11",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "HIMS",
-      "price": 12.04,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 5,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 14.71,
-        "sma50": 21.84,
-        "sma200": 26.28,
-        "avg_vol_m": 11.25,
-        "retr_pct": 27.4,
+        "sma50": 13.58,
+        "sma200": 15.7,
+        "avg_vol_m": 28.78,
+        "retr_pct": 10.5,
         "exp_date": "2026-12-14",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "HRL",
-      "price": 18.75,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 5,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 21.24,
-        "sma50": 21.03,
-        "sma200": 21.92,
-        "avg_vol_m": 7.11,
-        "retr_pct": 3.8,
-        "exp_date": "2026-12-03",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "SRE",
-      "price": 77.32,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 5,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 78.52,
-        "sma50": 80.22,
-        "sma200": 86.3,
-        "avg_vol_m": 5.18,
-        "retr_pct": 24.9,
-        "exp_date": "2026-12-11",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "APP",
-      "price": 432.54,
-      "bias": "BULL",
-      "direction": "BULL",
-      "met": 5,
-      "weekly_bias": "BULL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 405.43,
-        "sma50": 341.98,
-        "sma200": 404.14,
-        "avg_vol_m": 5.02,
-        "retr_pct": 7.6,
-        "exp_date": "2026-12-08",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "LUV",
-      "price": 42.34,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 5,
-      "weekly_bias": "NEUTRAL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 45.09,
-        "sma50": 43.73,
-        "sma200": 42.71,
-        "avg_vol_m": 4.97,
-        "retr_pct": 19.0,
-        "exp_date": "2026-12-09",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "OKTA",
-      "price": 206.54,
-      "bias": "BULL",
-      "direction": "BULL",
-      "met": 5,
-      "weekly_bias": "NEUTRAL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 205.55,
-        "sma50": 203.09,
-        "sma200": 141.99,
-        "avg_vol_m": 4.21,
-        "retr_pct": 38.3,
-        "exp_date": "2026-12-02",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "ARE",
-      "price": 39.35,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 5,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 40.59,
-        "sma50": 42.25,
-        "sma200": 46.63,
-        "avg_vol_m": 2.88,
-        "retr_pct": 16.4,
-        "exp_date": "2026-12-02",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "CHRW",
-      "price": 136.33,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 5,
-      "weekly_bias": "BULL",
-      "weekly_conflict": true,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 141.92,
-        "sma50": 137.75,
-        "sma200": 160.88,
-        "avg_vol_m": 2.13,
-        "retr_pct": 4.6,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "AFL",
-      "price": 111.52,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 5,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 123.27,
-        "sma50": 121.85,
-        "sma200": 116.72,
-        "avg_vol_m": 2.09,
-        "retr_pct": 13.7,
-        "exp_date": "2026-12-14",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "CRSP",
-      "price": 39.4,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 5,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 43.22,
-        "sma50": 47.08,
-        "sma200": 51.5,
-        "avg_vol_m": 2.07,
-        "retr_pct": 4.0,
-        "exp_date": "2026-12-14",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "VRSK",
-      "price": 207.31,
-      "bias": "BULL",
-      "direction": "BULL",
-      "met": 5,
-      "weekly_bias": "BULL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 204.31,
-        "sma50": 197.09,
-        "sma200": 186.3,
-        "avg_vol_m": 1.77,
-        "retr_pct": 33.6,
-        "exp_date": "2026-12-08",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "PNW",
-      "price": 98.14,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 5,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 101.97,
-        "sma50": 102.78,
-        "sma200": 100.19,
-        "avg_vol_m": 1.75,
-        "retr_pct": 42.3,
-        "exp_date": "2026-12-11",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "BIIB",
-      "price": 294.4,
-      "bias": "BULL",
-      "direction": "BULL",
-      "met": 5,
-      "weekly_bias": "BULL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 276.57,
-        "sma50": 256.32,
-        "sma200": 214.08,
-        "avg_vol_m": 1.48,
-        "retr_pct": 38.8,
-        "exp_date": "2026-12-03",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "F",
-      "price": 11.37,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 11.7,
-        "sma50": 11.89,
-        "sma200": 12.79,
-        "avg_vol_m": 56.42,
-        "retr_pct": -11.9,
-        "exp_date": "2026-12-02",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "T",
-      "price": 22.3,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BULL",
-      "weekly_conflict": true,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 22.63,
-        "sma50": 22.42,
-        "sma200": 23.96,
-        "avg_vol_m": 46.96,
-        "retr_pct": 53.4,
-        "exp_date": "2026-12-08",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "PFE",
-      "price": 26.59,
-      "bias": "MIXED",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": false,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 28.17,
-        "sma50": 28.7,
-        "sma200": 26.45,
-        "avg_vol_m": 33.99,
-        "retr_pct": 7.8,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "CMCSA",
-      "price": 25.79,
-      "bias": "BULL",
-      "direction": "BULL",
-      "met": 4,
-      "weekly_bias": "BULL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 25.6,
-        "sma50": 23.93,
-        "sma200": 24.81,
-        "avg_vol_m": 30.19,
-        "retr_pct": 125.2,
-        "exp_date": "2026-12-08",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "CSCO",
-      "price": 118.44,
-      "bias": "BULL",
-      "direction": "BULL",
-      "met": 4,
-      "weekly_bias": "BULL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 104.94,
-        "sma50": 105.86,
-        "sma200": 104.39,
-        "avg_vol_m": 25.58,
-        "retr_pct": 14.9,
-        "exp_date": "2026-12-08",
         "exp_dir": "BULL"
       }
     },
     {
       "ticker": "UBER",
-      "price": 57.61,
+      "price": 58.3,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -494,18 +369,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 64.14,
-        "sma50": 66.95,
-        "sma200": 71.66,
-        "avg_vol_m": 21.38,
-        "retr_pct": 2.0,
+        "sma20": 63.61,
+        "sma50": 66.73,
+        "sma200": 71.57,
+        "avg_vol_m": 22.29,
+        "retr_pct": 23.6,
         "exp_date": "2026-12-15",
         "exp_dir": "BEAR"
       }
     },
     {
       "ticker": "SKYD",
-      "price": 7.76,
+      "price": 7.64,
       "bias": "MIXED",
       "direction": "BULL",
       "met": 4,
@@ -519,47 +394,97 @@
         "liquid": true
       },
       "details": {
-        "sma20": 6.66,
-        "sma50": 7.47,
-        "sma200": 9.39,
-        "avg_vol_m": 16.61,
-        "retr_pct": 26.6,
+        "sma20": 6.7,
+        "sma50": 7.43,
+        "sma200": 9.37,
+        "avg_vol_m": 17.34,
+        "retr_pct": 45.3,
         "exp_date": "2026-12-14",
         "exp_dir": "BULL"
       }
     },
     {
-      "ticker": "CMG",
-      "price": 37.1,
-      "bias": "MIXED",
+      "ticker": "RKLB",
+      "price": 53.79,
+      "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
-      "weekly_bias": "BULL",
-      "weekly_conflict": true,
+      "weekly_bias": "NEUTRAL",
+      "weekly_conflict": false,
       "conditions": {
-        "topdown_bias": false,
+        "topdown_bias": true,
         "expansion": true,
-        "in_zone": true,
+        "in_zone": false,
         "vol_confirm": true,
         "liquid": true
       },
       "details": {
-        "sma20": 37.75,
-        "sma50": 34.2,
-        "sma200": 33.78,
-        "avg_vol_m": 15.57,
-        "retr_pct": 14.3,
+        "sma20": 54.0,
+        "sma50": 56.23,
+        "sma200": 76.33,
+        "avg_vol_m": 16.02,
+        "retr_pct": 53.6,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "C",
+      "price": 105.46,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 113.19,
+        "sma50": 119.12,
+        "sma200": 125.75,
+        "avg_vol_m": 12.3,
+        "retr_pct": -104.2,
+        "exp_date": "2026-12-08",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "HIMS",
+      "price": 12.45,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 14.46,
+        "sma50": 21.5,
+        "sma200": 26.26,
+        "avg_vol_m": 11.01,
+        "retr_pct": 61.4,
         "exp_date": "2026-12-14",
         "exp_dir": "BEAR"
       }
     },
     {
-      "ticker": "DIS",
-      "price": 129.72,
-      "bias": "BULL",
-      "direction": "BULL",
+      "ticker": "NEE",
+      "price": 80.09,
+      "bias": "BEAR",
+      "direction": "BEAR",
       "met": 4,
-      "weekly_bias": "BULL",
+      "weekly_bias": "BEAR",
       "weekly_conflict": false,
       "conditions": {
         "topdown_bias": true,
@@ -569,43 +494,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 127.46,
-        "sma50": 118.5,
-        "sma200": 105.63,
-        "avg_vol_m": 13.29,
-        "retr_pct": 2.5,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "C",
-      "price": 104.29,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 113.92,
-        "sma50": 119.57,
-        "sma200": 125.77,
-        "avg_vol_m": 11.85,
-        "retr_pct": -126.8,
-        "exp_date": "2026-12-08",
+        "sma20": 83.98,
+        "sma50": 82.61,
+        "sma200": 85.36,
+        "avg_vol_m": 10.71,
+        "retr_pct": 4.4,
+        "exp_date": "2026-12-11",
         "exp_dir": "BEAR"
       }
     },
     {
       "ticker": "FIS",
-      "price": 23.05,
+      "price": 22.98,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -619,18 +519,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 25.42,
-        "sma50": 30.22,
-        "sma200": 38.49,
-        "avg_vol_m": 10.06,
-        "retr_pct": -74.1,
+        "sma20": 25.22,
+        "sma50": 30.02,
+        "sma200": 38.37,
+        "avg_vol_m": 10.26,
+        "retr_pct": -78.7,
         "exp_date": "2026-12-08",
         "exp_dir": "BEAR"
       }
     },
     {
       "ticker": "CRM",
-      "price": 161.1,
+      "price": 156.77,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -644,22 +544,47 @@
         "liquid": true
       },
       "details": {
-        "sma20": 183.22,
-        "sma50": 211.81,
-        "sma200": 196.76,
-        "avg_vol_m": 9.68,
-        "retr_pct": 144.4,
+        "sma20": 181.34,
+        "sma50": 210.45,
+        "sma200": 196.57,
+        "avg_vol_m": 9.76,
+        "retr_pct": 172.8,
         "exp_date": "2026-12-03",
         "exp_dir": "BULL"
       }
     },
     {
       "ticker": "PEP",
-      "price": 137.36,
+      "price": 136.1,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "NEUTRAL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 138.52,
+        "sma50": 136.15,
+        "sma200": 139.95,
+        "avg_vol_m": 9.06,
+        "retr_pct": 58.7,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "PG",
+      "price": 172.78,
       "bias": "MIXED",
       "direction": "BULL",
       "met": 4,
-      "weekly_bias": "NEUTRAL",
+      "weekly_bias": "BULL",
       "weekly_conflict": false,
       "conditions": {
         "topdown_bias": false,
@@ -669,18 +594,43 @@
         "liquid": true
       },
       "details": {
-        "sma20": 138.74,
-        "sma50": 135.92,
-        "sma200": 140.06,
-        "avg_vol_m": 8.96,
-        "retr_pct": 34.8,
-        "exp_date": "2026-12-14",
+        "sma20": 173.03,
+        "sma50": 165.8,
+        "sma200": 149.81,
+        "avg_vol_m": 8.98,
+        "retr_pct": 41.8,
+        "exp_date": "2026-12-16",
         "exp_dir": "BULL"
       }
     },
     {
+      "ticker": "XEL",
+      "price": 76.7,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 79.78,
+        "sma50": 78.67,
+        "sma200": 77.83,
+        "avg_vol_m": 8.71,
+        "retr_pct": 40.6,
+        "exp_date": "2026-12-11",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
       "ticker": "IP",
-      "price": 29.72,
+      "price": 29.16,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -694,18 +644,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 31.4,
-        "sma50": 32.62,
-        "sma200": 34.68,
-        "avg_vol_m": 8.55,
-        "retr_pct": 100.3,
+        "sma20": 31.25,
+        "sma50": 32.57,
+        "sma200": 34.62,
+        "avg_vol_m": 8.64,
+        "retr_pct": 119.0,
         "exp_date": "2026-12-07",
         "exp_dir": "BULL"
       }
     },
     {
       "ticker": "JPM",
-      "price": 290.41,
+      "price": 292.01,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -719,18 +669,93 @@
         "liquid": true
       },
       "details": {
-        "sma20": 314.91,
-        "sma50": 328.38,
-        "sma200": 323.72,
-        "avg_vol_m": 8.17,
-        "retr_pct": -20.6,
+        "sma20": 313.01,
+        "sma50": 327.59,
+        "sma200": 323.71,
+        "avg_vol_m": 8.31,
+        "retr_pct": -7.1,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "UNH",
+      "price": 338.88,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 347.16,
+        "sma50": 378.17,
+        "sma200": 369.55,
+        "avg_vol_m": 8.31,
+        "retr_pct": 26.4,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "HRL",
+      "price": 18.2,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 21.02,
+        "sma50": 21.0,
+        "sma200": 21.89,
+        "avg_vol_m": 7.39,
+        "retr_pct": -38.5,
+        "exp_date": "2026-12-03",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "GM",
+      "price": 82.55,
+      "bias": "MIXED",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 82.76,
+        "sma50": 83.35,
+        "sma200": 80.72,
+        "avg_vol_m": 6.64,
+        "retr_pct": 22.6,
         "exp_date": "2026-12-14",
         "exp_dir": "BEAR"
       }
     },
     {
       "ticker": "BKNG",
-      "price": 146.51,
+      "price": 146.09,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -744,18 +769,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 149.76,
-        "sma50": 154.89,
-        "sma200": 171.41,
+        "sma20": 149.37,
+        "sma50": 154.67,
+        "sma200": 171.32,
         "avg_vol_m": 6.59,
-        "retr_pct": 4.3,
+        "retr_pct": 0.5,
         "exp_date": "2026-12-15",
         "exp_dir": "BEAR"
       }
     },
     {
       "ticker": "IBM",
-      "price": 265.64,
+      "price": 267.77,
       "bias": "BULL",
       "direction": "BULL",
       "met": 4,
@@ -769,18 +794,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 254.29,
-        "sma50": 246.45,
-        "sma200": 242.39,
-        "avg_vol_m": 6.33,
-        "retr_pct": 110.4,
+        "sma20": 256.12,
+        "sma50": 247.41,
+        "sma200": 242.52,
+        "avg_vol_m": 6.54,
+        "retr_pct": 99.3,
         "exp_date": "2026-12-08",
         "exp_dir": "BULL"
       }
     },
     {
       "ticker": "ORLY",
-      "price": 85.83,
+      "price": 85.93,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -794,18 +819,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 92.32,
-        "sma50": 90.48,
-        "sma200": 89.94,
-        "avg_vol_m": 6.21,
-        "retr_pct": 0.9,
+        "sma20": 91.99,
+        "sma50": 90.5,
+        "sma200": 89.9,
+        "avg_vol_m": 6.33,
+        "retr_pct": 3.1,
         "exp_date": "2026-12-15",
         "exp_dir": "BEAR"
       }
     },
     {
       "ticker": "FTNT",
-      "price": 171.6,
+      "price": 174.13,
       "bias": "BULL",
       "direction": "BULL",
       "met": 4,
@@ -819,43 +844,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 152.21,
-        "sma50": 155.87,
-        "sma200": 138.03,
-        "avg_vol_m": 6.14,
-        "retr_pct": 89.6,
+        "sma20": 154.69,
+        "sma50": 155.53,
+        "sma200": 138.5,
+        "avg_vol_m": 6.23,
+        "retr_pct": 74.2,
         "exp_date": "2026-12-08",
         "exp_dir": "BULL"
       }
     },
     {
-      "ticker": "NI",
-      "price": 41.83,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 44.35,
-        "sma50": 43.68,
-        "sma200": 44.37,
-        "avg_vol_m": 5.44,
-        "retr_pct": -7.0,
-        "exp_date": "2026-12-11",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "ZTS",
-      "price": 77.62,
+      "ticker": "IVZ",
+      "price": 26.94,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -869,18 +869,93 @@
         "liquid": true
       },
       "details": {
-        "sma20": 81.29,
-        "sma50": 80.07,
-        "sma200": 85.77,
-        "avg_vol_m": 4.55,
-        "retr_pct": 22.1,
-        "exp_date": "2026-12-15",
+        "sma20": 28.24,
+        "sma50": 28.37,
+        "sma200": 27.84,
+        "avg_vol_m": 5.63,
+        "retr_pct": 27.9,
+        "exp_date": "2026-12-14",
         "exp_dir": "BEAR"
       }
     },
     {
-      "ticker": "MET",
-      "price": 85.28,
+      "ticker": "NI",
+      "price": 41.7,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 44.22,
+        "sma50": 43.7,
+        "sma200": 44.35,
+        "avg_vol_m": 5.41,
+        "retr_pct": 32.8,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "EBAY",
+      "price": 101.2,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 109.5,
+        "sma50": 115.31,
+        "sma200": 107.45,
+        "avg_vol_m": 5.27,
+        "retr_pct": 9.9,
+        "exp_date": "2026-12-10",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "APP",
+      "price": 448.21,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 407.89,
+        "sma50": 345.37,
+        "sma200": 404.19,
+        "avg_vol_m": 5.12,
+        "retr_pct": -23.9,
+        "exp_date": "2026-12-08",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "LUV",
+      "price": 41.23,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -894,18 +969,43 @@
         "liquid": true
       },
       "details": {
-        "sma20": 97.31,
-        "sma50": 98.94,
-        "sma200": 88.25,
-        "avg_vol_m": 4.05,
-        "retr_pct": -81.4,
+        "sma20": 44.87,
+        "sma50": 43.7,
+        "sma200": 42.68,
+        "avg_vol_m": 5.04,
+        "retr_pct": -22.3,
+        "exp_date": "2026-12-09",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "MET",
+      "price": 85.99,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 96.54,
+        "sma50": 98.73,
+        "sma200": 88.32,
+        "avg_vol_m": 4.07,
+        "retr_pct": -72.0,
         "exp_date": "2026-12-10",
         "exp_dir": "BEAR"
       }
     },
     {
       "ticker": "LULU",
-      "price": 90.46,
+      "price": 90.5,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -919,93 +1019,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 101.52,
-        "sma50": 102.09,
-        "sma200": 121.69,
-        "avg_vol_m": 4.01,
-        "retr_pct": 111.8,
+        "sma20": 100.83,
+        "sma50": 102.03,
+        "sma200": 121.27,
+        "avg_vol_m": 4.04,
+        "retr_pct": 111.3,
         "exp_date": "2026-12-09",
         "exp_dir": "BULL"
       }
     },
     {
-      "ticker": "SWKS",
-      "price": 76.43,
-      "bias": "MIXED",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": false,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 79.89,
-        "sma50": 81.74,
-        "sma200": 70.95,
-        "avg_vol_m": 3.62,
-        "retr_pct": 20.2,
-        "exp_date": "2026-12-02",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "CMS",
-      "price": 68.49,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "NEUTRAL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 70.43,
-        "sma50": 69.05,
-        "sma200": 71.09,
-        "avg_vol_m": 3.46,
-        "retr_pct": 2.3,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "EIX",
-      "price": 63.33,
-      "bias": "MIXED",
-      "direction": "BULL",
-      "met": 4,
-      "weekly_bias": "BULL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": false,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 63.0,
-        "sma50": 59.93,
-        "sma200": 65.81,
-        "avg_vol_m": 3.42,
-        "retr_pct": 13.1,
-        "exp_date": "2026-12-14",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "AMCR",
-      "price": 40.58,
+      "ticker": "ETR",
+      "price": 101.07,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -1019,18 +1044,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 43.64,
-        "sma50": 43.86,
-        "sma200": 41.47,
-        "avg_vol_m": 3.37,
-        "retr_pct": 1.6,
-        "exp_date": "2026-12-15",
+        "sma20": 106.04,
+        "sma50": 106.73,
+        "sma200": 107.71,
+        "avg_vol_m": 3.9,
+        "retr_pct": 18.9,
+        "exp_date": "2026-12-11",
         "exp_dir": "BEAR"
       }
     },
     {
-      "ticker": "CHTR",
-      "price": 173.47,
+      "ticker": "EW",
+      "price": 106.69,
       "bias": "BULL",
       "direction": "BULL",
       "met": 4,
@@ -1039,23 +1064,73 @@
       "conditions": {
         "topdown_bias": true,
         "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
+        "in_zone": true,
+        "vol_confirm": false,
         "liquid": true
       },
       "details": {
-        "sma20": 153.7,
-        "sma50": 130.23,
-        "sma200": 153.61,
-        "avg_vol_m": 3.33,
-        "retr_pct": 60.8,
-        "exp_date": "2026-12-08",
+        "sma20": 105.5,
+        "sma50": 98.63,
+        "sma200": 89.06,
+        "avg_vol_m": 3.85,
+        "retr_pct": 46.7,
+        "exp_date": "2026-12-04",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "BEN",
+      "price": 30.73,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 33.19,
+        "sma50": 32.89,
+        "sma200": 30.98,
+        "avg_vol_m": 3.51,
+        "retr_pct": 19.6,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "VTR",
+      "price": 88.31,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 88.27,
+        "sma50": 86.97,
+        "sma200": 86.99,
+        "avg_vol_m": 3.48,
+        "retr_pct": 20.9,
+        "exp_date": "2026-12-16",
         "exp_dir": "BULL"
       }
     },
     {
       "ticker": "OTIS",
-      "price": 68.9,
+      "price": 68.66,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -1069,18 +1144,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 76.03,
-        "sma50": 74.35,
-        "sma200": 73.46,
-        "avg_vol_m": 3.31,
-        "retr_pct": -114.4,
+        "sma20": 75.61,
+        "sma50": 74.4,
+        "sma200": 73.35,
+        "avg_vol_m": 3.44,
+        "retr_pct": -120.3,
         "exp_date": "2026-12-08",
         "exp_dir": "BEAR"
       }
     },
     {
-      "ticker": "ROST",
-      "price": 192.51,
+      "ticker": "AEP",
+      "price": 121.53,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -1089,23 +1164,48 @@
       "conditions": {
         "topdown_bias": true,
         "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
+        "in_zone": true,
+        "vol_confirm": false,
         "liquid": true
       },
       "details": {
-        "sma20": 208.31,
-        "sma50": 222.28,
-        "sma200": 225.17,
-        "avg_vol_m": 3.21,
-        "retr_pct": -24.5,
-        "exp_date": "2026-12-07",
+        "sma20": 126.22,
+        "sma50": 126.49,
+        "sma200": 126.98,
+        "avg_vol_m": 3.39,
+        "retr_pct": 9.2,
+        "exp_date": "2026-12-11",
         "exp_dir": "BEAR"
       }
     },
     {
-      "ticker": "DG",
-      "price": 137.2,
+      "ticker": "EIX",
+      "price": 62.54,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 63.01,
+        "sma50": 60.12,
+        "sma200": 65.77,
+        "avg_vol_m": 3.39,
+        "retr_pct": 38.2,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "CHTR",
+      "price": 172.35,
       "bias": "BULL",
       "direction": "BULL",
       "met": 4,
@@ -1119,68 +1219,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 136.03,
-        "sma50": 133.57,
-        "sma200": 122.98,
-        "avg_vol_m": 2.86,
-        "retr_pct": -32.4,
-        "exp_date": "2026-12-03",
+        "sma20": 155.39,
+        "sma50": 131.51,
+        "sma200": 153.32,
+        "avg_vol_m": 3.34,
+        "retr_pct": 67.2,
+        "exp_date": "2026-12-08",
         "exp_dir": "BULL"
       }
     },
     {
-      "ticker": "AXP",
-      "price": 289.59,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 309.18,
-        "sma50": 314.15,
-        "sma200": 319.66,
-        "avg_vol_m": 2.81,
-        "retr_pct": 2.8,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "TRMB",
-      "price": 51.6,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 53.95,
-        "sma50": 57.56,
-        "sma200": 58.78,
-        "avg_vol_m": 2.71,
-        "retr_pct": 2.1,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "HAS",
-      "price": 116.12,
+      "ticker": "DHR",
+      "price": 231.24,
       "bias": "BULL",
       "direction": "BULL",
       "met": 4,
@@ -1194,93 +1244,43 @@
         "liquid": true
       },
       "details": {
-        "sma20": 114.52,
-        "sma50": 111.96,
-        "sma200": 94.61,
-        "avg_vol_m": 2.55,
-        "retr_pct": 34.3,
-        "exp_date": "2026-12-08",
+        "sma20": 227.59,
+        "sma50": 228.5,
+        "sma200": 202.15,
+        "avg_vol_m": 3.22,
+        "retr_pct": 3.5,
+        "exp_date": "2026-12-16",
         "exp_dir": "BULL"
       }
     },
     {
-      "ticker": "AEE",
-      "price": 104.43,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 111.22,
-        "sma50": 109.1,
-        "sma200": 107.78,
-        "avg_vol_m": 2.32,
-        "retr_pct": -15.4,
-        "exp_date": "2026-12-11",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "LIN",
-      "price": 487.88,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 515.44,
-        "sma50": 509.31,
-        "sma200": 497.45,
-        "avg_vol_m": 2.17,
-        "retr_pct": 1.1,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "PNR",
-      "price": 65.32,
-      "bias": "MIXED",
-      "direction": "BEAR",
+      "ticker": "CCI",
+      "price": 87.78,
+      "bias": "BULL",
+      "direction": "BULL",
       "met": 4,
       "weekly_bias": "NEUTRAL",
       "weekly_conflict": false,
       "conditions": {
-        "topdown_bias": false,
+        "topdown_bias": true,
         "expansion": true,
         "in_zone": true,
-        "vol_confirm": true,
+        "vol_confirm": false,
         "liquid": true
       },
       "details": {
-        "sma20": 69.71,
-        "sma50": 64.25,
-        "sma200": 70.62,
-        "avg_vol_m": 2.15,
-        "retr_pct": 12.0,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
+        "sma20": 83.6,
+        "sma50": 83.44,
+        "sma200": 79.99,
+        "avg_vol_m": 3.01,
+        "retr_pct": 17.4,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
       }
     },
     {
-      "ticker": "TWLO",
-      "price": 176.66,
+      "ticker": "PEG",
+      "price": 71.87,
       "bias": "BEAR",
       "direction": "BEAR",
       "met": 4,
@@ -1294,93 +1294,18 @@
         "liquid": true
       },
       "details": {
-        "sma20": 182.74,
-        "sma50": 218.89,
-        "sma200": 200.22,
-        "avg_vol_m": 2.0,
-        "retr_pct": 47.7,
-        "exp_date": "2026-12-10",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "CF",
-      "price": 106.04,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 116.17,
-        "sma50": 117.41,
-        "sma200": 119.02,
-        "avg_vol_m": 1.93,
-        "retr_pct": -5.8,
+        "sma20": 74.08,
+        "sma50": 72.91,
+        "sma200": 75.4,
+        "avg_vol_m": 2.94,
+        "retr_pct": 1.7,
         "exp_date": "2026-12-11",
         "exp_dir": "BEAR"
       }
     },
     {
-      "ticker": "PRU",
-      "price": 103.47,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 116.77,
-        "sma50": 116.37,
-        "sma200": 108.4,
-        "avg_vol_m": 1.81,
-        "retr_pct": -61.5,
-        "exp_date": "2026-12-10",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "PFG",
-      "price": 93.22,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 105.38,
-        "sma50": 108.21,
-        "sma200": 104.39,
-        "avg_vol_m": 1.76,
-        "retr_pct": 51.5,
-        "exp_date": "2026-12-14",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "VEEV",
-      "price": 262.99,
+      "ticker": "TRMB",
+      "price": 55.48,
       "bias": "MIXED",
       "direction": "BULL",
       "met": 4,
@@ -1394,122 +1319,22 @@
         "liquid": true
       },
       "details": {
-        "sma20": 271.27,
-        "sma50": 292.39,
-        "sma200": 222.94,
-        "avg_vol_m": 1.67,
+        "sma20": 54.05,
+        "sma50": 57.45,
+        "sma200": 58.71,
+        "avg_vol_m": 2.91,
         "retr_pct": 38.2,
-        "exp_date": "2026-12-04",
+        "exp_date": "2026-12-16",
         "exp_dir": "BULL"
       }
     },
     {
-      "ticker": "AME",
-      "price": 224.64,
-      "bias": "BEAR",
-      "direction": "BEAR",
+      "ticker": "DG",
+      "price": 137.27,
+      "bias": "BULL",
+      "direction": "BULL",
       "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 232.85,
-        "sma50": 239.14,
-        "sma200": 234.51,
-        "avg_vol_m": 1.41,
-        "retr_pct": 3.7,
-        "exp_date": "2026-12-10",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "EXPE",
-      "price": 228.86,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 246.61,
-        "sma50": 264.5,
-        "sma200": 260.63,
-        "avg_vol_m": 1.35,
-        "retr_pct": 4.6,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "ATO",
-      "price": 162.75,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 169.91,
-        "sma50": 169.08,
-        "sma200": 171.99,
-        "avg_vol_m": 1.34,
-        "retr_pct": 3.4,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "AOS",
-      "price": 60.91,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 64.93,
-        "sma50": 62.71,
-        "sma200": 61.14,
-        "avg_vol_m": 1.25,
-        "retr_pct": 0.8,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "GPC",
-      "price": 113.65,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
+      "weekly_bias": "BULL",
       "weekly_conflict": false,
       "conditions": {
         "topdown_bias": true,
@@ -1519,245 +1344,20 @@
         "liquid": true
       },
       "details": {
-        "sma20": 121.53,
-        "sma50": 123.39,
-        "sma200": 116.24,
-        "avg_vol_m": 1.2,
-        "retr_pct": 125.1,
+        "sma20": 136.22,
+        "sma50": 133.85,
+        "sma200": 122.91,
+        "avg_vol_m": 2.86,
+        "retr_pct": -33.3,
         "exp_date": "2026-12-03",
         "exp_dir": "BULL"
       }
     },
     {
-      "ticker": "FFIV",
-      "price": 410.68,
+      "ticker": "HAS",
+      "price": 117.9,
       "bias": "BULL",
       "direction": "BULL",
-      "met": 4,
-      "weekly_bias": "BULL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 355.43,
-        "sma50": 380.93,
-        "sma200": 373.85,
-        "avg_vol_m": 1.19,
-        "retr_pct": 58.3,
-        "exp_date": "2026-12-08",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "DTE",
-      "price": 132.59,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 136.65,
-        "sma50": 134.32,
-        "sma200": 139.19,
-        "avg_vol_m": 1.18,
-        "retr_pct": 13.5,
-        "exp_date": "2026-12-11",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "TKO",
-      "price": 220.9,
-      "bias": "BULL",
-      "direction": "BULL",
-      "met": 4,
-      "weekly_bias": "BULL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 199.87,
-        "sma50": 188.94,
-        "sma200": 190.25,
-        "avg_vol_m": 1.13,
-        "retr_pct": 158.2,
-        "exp_date": "2026-12-10",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "L",
-      "price": 102.05,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 108.67,
-        "sma50": 109.58,
-        "sma200": 109.64,
-        "avg_vol_m": 1.12,
-        "retr_pct": -52.7,
-        "exp_date": "2026-12-14",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "NTRS",
-      "price": 149.71,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 164.48,
-        "sma50": 167.67,
-        "sma200": 167.17,
-        "avg_vol_m": 1.04,
-        "retr_pct": -72.3,
-        "exp_date": "2026-12-09",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "ROK",
-      "price": 370.62,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": false,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 389.87,
-        "sma50": 409.26,
-        "sma200": 422.31,
-        "avg_vol_m": 1.04,
-        "retr_pct": 4.0,
-        "exp_date": "2026-12-15",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "APD",
-      "price": 283.37,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 307.96,
-        "sma50": 305.09,
-        "sma200": 293.18,
-        "avg_vol_m": 0.96,
-        "retr_pct": 391.0,
-        "exp_date": "2026-12-02",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "JKHY",
-      "price": 145.03,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 169.43,
-        "sma50": 164.48,
-        "sma200": 153.34,
-        "avg_vol_m": 0.96,
-        "retr_pct": -46.9,
-        "exp_date": "2026-12-08",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "JBHT",
-      "price": 211.13,
-      "bias": "BEAR",
-      "direction": "BEAR",
-      "met": 4,
-      "weekly_bias": "BEAR",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": true,
-        "expansion": true,
-        "in_zone": false,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 227.84,
-        "sma50": 226.93,
-        "sma200": 246.75,
-        "avg_vol_m": 0.95,
-        "retr_pct": -87.5,
-        "exp_date": "2026-12-10",
-        "exp_dir": "BEAR"
-      }
-    },
-    {
-      "ticker": "FRT",
-      "price": 108.36,
-      "bias": "BEAR",
-      "direction": "BEAR",
       "met": 4,
       "weekly_bias": "NEUTRAL",
       "weekly_conflict": false,
@@ -1769,12 +1369,887 @@
         "liquid": true
       },
       "details": {
-        "sma20": 111.75,
-        "sma50": 110.28,
-        "sma200": 112.78,
-        "avg_vol_m": 0.79,
-        "retr_pct": 3.4,
+        "sma20": 114.53,
+        "sma50": 112.51,
+        "sma200": 94.72,
+        "avg_vol_m": 2.61,
+        "retr_pct": 3.8,
+        "exp_date": "2026-12-08",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "AEE",
+      "price": 104.82,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 110.9,
+        "sma50": 109.18,
+        "sma200": 107.76,
+        "avg_vol_m": 2.36,
+        "retr_pct": -6.7,
+        "exp_date": "2026-12-11",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "CHD",
+      "price": 109.97,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 111.79,
+        "sma50": 108.55,
+        "sma200": 99.37,
+        "avg_vol_m": 2.21,
+        "retr_pct": 24.8,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "LIN",
+      "price": 487.91,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 514.16,
+        "sma50": 509.3,
+        "sma200": 497.41,
+        "avg_vol_m": 2.17,
+        "retr_pct": 1.3,
         "exp_date": "2026-12-15",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "ISRG",
+      "price": 407.17,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 415.72,
+        "sma50": 430.07,
+        "sma200": 420.97,
+        "avg_vol_m": 2.16,
+        "retr_pct": 13.3,
+        "exp_date": "2026-12-09",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "SNPS",
+      "price": 451.12,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": true,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 427.87,
+        "sma50": 450.17,
+        "sma200": 440.66,
+        "avg_vol_m": 2.09,
+        "retr_pct": 31.8,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "CRSP",
+      "price": 39.05,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 43.17,
+        "sma50": 46.78,
+        "sma200": 51.4,
+        "avg_vol_m": 2.03,
+        "retr_pct": -6.0,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "CF",
+      "price": 105.42,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 115.48,
+        "sma50": 117.21,
+        "sma200": 119.03,
+        "avg_vol_m": 2.01,
+        "retr_pct": -13.4,
+        "exp_date": "2026-12-11",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "WM",
+      "price": 234.32,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "NEUTRAL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 241.56,
+        "sma50": 234.64,
+        "sma200": 225.19,
+        "avg_vol_m": 1.92,
+        "retr_pct": 46.5,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "TMO",
+      "price": 698.45,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "NEUTRAL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 688.05,
+        "sma50": 687.94,
+        "sma200": 571.99,
+        "avg_vol_m": 1.89,
+        "retr_pct": 5.8,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "A",
+      "price": 183.41,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 179.52,
+        "sma50": 176.41,
+        "sma200": 143.46,
+        "avg_vol_m": 1.88,
+        "retr_pct": 5.5,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "PRU",
+      "price": 104.07,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 115.92,
+        "sma50": 116.2,
+        "sma200": 108.45,
+        "avg_vol_m": 1.83,
+        "retr_pct": -54.4,
+        "exp_date": "2026-12-10",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "PFG",
+      "price": 92.41,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 104.47,
+        "sma50": 107.88,
+        "sma200": 104.4,
+        "avg_vol_m": 1.81,
+        "retr_pct": 62.3,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "PNW",
+      "price": 98.71,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 101.77,
+        "sma50": 102.81,
+        "sma200": 100.19,
+        "avg_vol_m": 1.77,
+        "retr_pct": 57.7,
+        "exp_date": "2026-12-11",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "VEEV",
+      "price": 266.35,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": true,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 270.16,
+        "sma50": 292.05,
+        "sma200": 223.34,
+        "avg_vol_m": 1.68,
+        "retr_pct": 28.1,
+        "exp_date": "2026-12-04",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "HUM",
+      "price": 425.89,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 411.79,
+        "sma50": 418.94,
+        "sma200": 341.69,
+        "avg_vol_m": 1.67,
+        "retr_pct": 28.0,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "IQV",
+      "price": 267.56,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "NEUTRAL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 256.71,
+        "sma50": 263.54,
+        "sma200": 219.4,
+        "avg_vol_m": 1.39,
+        "retr_pct": 6.5,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "JBL",
+      "price": 287.42,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 242.58,
+        "sma50": 261.46,
+        "sma200": 306.44,
+        "avg_vol_m": 1.36,
+        "retr_pct": 22.7,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "EXPE",
+      "price": 229.88,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 245.97,
+        "sma50": 263.91,
+        "sma200": 260.71,
+        "avg_vol_m": 1.34,
+        "retr_pct": 10.1,
+        "exp_date": "2026-12-15",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "GPC",
+      "price": 112.59,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 121.18,
+        "sma50": 123.12,
+        "sma200": 116.24,
+        "avg_vol_m": 1.28,
+        "retr_pct": 140.4,
+        "exp_date": "2026-12-03",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "FFIV",
+      "price": 436.95,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 362.02,
+        "sma50": 380.27,
+        "sma200": 374.63,
+        "avg_vol_m": 1.27,
+        "retr_pct": -22.5,
+        "exp_date": "2026-12-08",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "DTE",
+      "price": 132.2,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 136.44,
+        "sma50": 134.4,
+        "sma200": 139.13,
+        "avg_vol_m": 1.17,
+        "retr_pct": 4.9,
+        "exp_date": "2026-12-11",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "L",
+      "price": 102.23,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 108.27,
+        "sma50": 109.49,
+        "sma200": 109.59,
+        "avg_vol_m": 1.17,
+        "retr_pct": -45.8,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "TKO",
+      "price": 221.29,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 201.57,
+        "sma50": 189.85,
+        "sma200": 190.27,
+        "avg_vol_m": 1.16,
+        "retr_pct": 161.0,
+        "exp_date": "2026-12-10",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "NTRS",
+      "price": 150.89,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 163.46,
+        "sma50": 167.31,
+        "sma200": 167.22,
+        "avg_vol_m": 1.06,
+        "retr_pct": -61.4,
+        "exp_date": "2026-12-09",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "DGX",
+      "price": 268.56,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 265.12,
+        "sma50": 253.45,
+        "sma200": 221.64,
+        "avg_vol_m": 1.05,
+        "retr_pct": 15.9,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "VRSN",
+      "price": 327.73,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 322.62,
+        "sma50": 312.54,
+        "sma200": 283.93,
+        "avg_vol_m": 1.03,
+        "retr_pct": 11.2,
+        "exp_date": "2026-12-07",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "JKHY",
+      "price": 148.45,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 168.1,
+        "sma50": 164.57,
+        "sma200": 153.26,
+        "avg_vol_m": 1.01,
+        "retr_pct": -28.6,
+        "exp_date": "2026-12-08",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "RVTY",
+      "price": 156.16,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "NEUTRAL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 152.02,
+        "sma50": 154.53,
+        "sma200": 119.66,
+        "avg_vol_m": 0.98,
+        "retr_pct": 14.5,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "JBHT",
+      "price": 210.9,
+      "bias": "BEAR",
+      "direction": "BEAR",
+      "met": 4,
+      "weekly_bias": "BEAR",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": false,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 227.17,
+        "sma50": 226.64,
+        "sma200": 246.66,
+        "avg_vol_m": 0.95,
+        "retr_pct": -89.5,
+        "exp_date": "2026-12-10",
+        "exp_dir": "BEAR"
+      }
+    },
+    {
+      "ticker": "WAT",
+      "price": 480.32,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 467.04,
+        "sma50": 458.86,
+        "sma200": 387.19,
+        "avg_vol_m": 0.95,
+        "retr_pct": 2.5,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "LH",
+      "price": 379.7,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": false,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 375.67,
+        "sma50": 356.05,
+        "sma200": 301.7,
+        "avg_vol_m": 0.67,
+        "retr_pct": 16.9,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "WTW",
+      "price": 342.0,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 347.23,
+        "sma50": 331.0,
+        "sma200": 300.56,
+        "avg_vol_m": 0.63,
+        "retr_pct": 10.2,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "TYL",
+      "price": 402.98,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 414.39,
+        "sma50": 397.26,
+        "sma200": 344.32,
+        "avg_vol_m": 0.61,
+        "retr_pct": 11.7,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "CPAY",
+      "price": 450.02,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 450.14,
+        "sma50": 431.66,
+        "sma200": 374.5,
+        "avg_vol_m": 0.57,
+        "retr_pct": 5.3,
+        "exp_date": "2026-12-16",
+        "exp_dir": "BULL"
+      }
+    },
+    {
+      "ticker": "NDSN",
+      "price": 325.6,
+      "bias": "BULL",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "NEUTRAL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": true,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": false
+      },
+      "details": {
+        "sma20": 325.34,
+        "sma50": 325.12,
+        "sma200": 300.58,
+        "avg_vol_m": 0.37,
+        "retr_pct": 49.2,
+        "exp_date": "2026-12-16",
         "exp_dir": "BEAR"
       }
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:02:03.061897+00:00",
+  "generated_at": "2026-12-23T02:55:15.269684+00:00",
   "universe_size": 548,
   "min_met": 4,
   "candidates": [
@@ -22,7 +22,7 @@
         "sma20": 3.22,
         "sma50": 4.42,
         "sma200": 8.73,
-        "avg_vol_m": 32.53,
+        "avg_vol_m": 32.54,
         "retr_pct": 9.7,
         "exp_date": "2026-12-21",
         "exp_dir": "BEAR"
@@ -522,7 +522,7 @@
         "sma20": 27.77,
         "sma50": 28.57,
         "sma200": 26.46,
-        "avg_vol_m": 38.91,
+        "avg_vol_m": 38.95,
         "retr_pct": -29.5,
         "exp_date": "2026-12-15",
         "exp_dir": "BEAR"
@@ -547,7 +547,7 @@
         "sma20": 25.78,
         "sma50": 24.33,
         "sma200": 24.72,
-        "avg_vol_m": 32.7,
+        "avg_vol_m": 32.79,
         "retr_pct": 91.6,
         "exp_date": "2026-12-08",
         "exp_dir": "BULL"
@@ -722,7 +722,7 @@
         "sma20": 83.65,
         "sma50": 83.64,
         "sma200": 80.88,
-        "avg_vol_m": 10.55,
+        "avg_vol_m": 10.57,
         "retr_pct": 10.1,
         "exp_date": "2026-12-21",
         "exp_dir": "BULL"
@@ -747,7 +747,7 @@
         "sma20": 34.15,
         "sma50": 34.61,
         "sma200": 35.14,
-        "avg_vol_m": 9.82,
+        "avg_vol_m": 9.94,
         "retr_pct": 6.1,
         "exp_date": "2026-12-11",
         "exp_dir": "BEAR"
@@ -772,7 +772,7 @@
         "sma20": 173.61,
         "sma50": 167.25,
         "sma200": 150.13,
-        "avg_vol_m": 9.5,
+        "avg_vol_m": 9.51,
         "retr_pct": 36.5,
         "exp_date": "2026-12-16",
         "exp_dir": "BULL"
@@ -972,7 +972,7 @@
         "sma20": 32.36,
         "sma50": 31.61,
         "sma200": 32.82,
-        "avg_vol_m": 5.07,
+        "avg_vol_m": 5.08,
         "retr_pct": 10.4,
         "exp_date": "2026-12-21",
         "exp_dir": "BULL"
@@ -1097,7 +1097,7 @@
         "sma20": 224.0,
         "sma50": 214.26,
         "sma200": 220.36,
-        "avg_vol_m": 4.06,
+        "avg_vol_m": 4.07,
         "retr_pct": 0.9,
         "exp_date": "2026-12-14",
         "exp_dir": "BEAR"
@@ -1247,7 +1247,7 @@
         "sma20": 32.87,
         "sma50": 32.82,
         "sma200": 31.06,
-        "avg_vol_m": 3.55,
+        "avg_vol_m": 3.56,
         "retr_pct": 32.4,
         "exp_date": "2026-12-14",
         "exp_dir": "BEAR"
@@ -1279,6 +1279,31 @@
       }
     },
     {
+      "ticker": "EIX",
+      "price": 63.65,
+      "bias": "MIXED",
+      "direction": "BULL",
+      "met": 4,
+      "weekly_bias": "BULL",
+      "weekly_conflict": false,
+      "conditions": {
+        "topdown_bias": false,
+        "expansion": true,
+        "in_zone": true,
+        "vol_confirm": true,
+        "liquid": true
+      },
+      "details": {
+        "sma20": 63.13,
+        "sma50": 60.65,
+        "sma200": 65.68,
+        "avg_vol_m": 3.52,
+        "retr_pct": 2.9,
+        "exp_date": "2026-12-14",
+        "exp_dir": "BULL"
+      }
+    },
+    {
       "ticker": "CHTR",
       "price": 174.92,
       "bias": "BULL",
@@ -1300,31 +1325,6 @@
         "avg_vol_m": 3.51,
         "retr_pct": 52.4,
         "exp_date": "2026-12-08",
-        "exp_dir": "BULL"
-      }
-    },
-    {
-      "ticker": "EIX",
-      "price": 63.65,
-      "bias": "MIXED",
-      "direction": "BULL",
-      "met": 4,
-      "weekly_bias": "BULL",
-      "weekly_conflict": false,
-      "conditions": {
-        "topdown_bias": false,
-        "expansion": true,
-        "in_zone": true,
-        "vol_confirm": true,
-        "liquid": true
-      },
-      "details": {
-        "sma20": 63.13,
-        "sma50": 60.65,
-        "sma200": 65.68,
-        "avg_vol_m": 3.51,
-        "retr_pct": 2.9,
-        "exp_date": "2026-12-14",
         "exp_dir": "BULL"
       }
     },
